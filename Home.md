@@ -1,1 +1,3 @@
-Welcome to the fig-standards wiki!
+Welcome to the PHP-FIG Standards wiki!
+
+* [[IDE/Editor Plugins|Editor-Plugins]]
