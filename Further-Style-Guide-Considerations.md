@@ -1,0 +1,7 @@
+Since the PSR-1 and 2 were created there have been a few edge-cases that were missed out. These are style guide questions that have fallen through the cracks and were not addressed in any of the existing PSR's.
+
+It's not clear if they will go into another PSR, be added as amendments (probably not) or listed as Errata. Discussions are happening about how amendments will be made (if at all) so this is a list of issues or threads that have raised these questions for consideration in the future.
+
+## PSR-2
+
+* Clarification on multi-line function calls ([#61](https://github.com/php-fig/fig-standards/issues/61))
