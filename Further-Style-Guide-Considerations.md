@@ -5,3 +5,4 @@ It's not clear if they will go into another PSR, be added as amendments (probabl
 ## PSR-2
 
 * Clarification on multi-line function calls ([#61](https://github.com/php-fig/fig-standards/issues/61))
+* Should "if ( ! " be an exception to the rule ([ML](https://groups.google.com/forum/?fromgroups=#!topic/php-fig/TRpoq0kdrZk))
