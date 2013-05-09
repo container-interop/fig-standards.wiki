@@ -7,3 +7,4 @@ It's not clear if they will go into another PSR, be added as amendments (probabl
 * Clarification on multi-line function calls ([#61](https://github.com/php-fig/fig-standards/issues/61))
 * Should "if ( ! " be an exception to the rule ([ML](https://groups.google.com/forum/?fromgroups=#!topic/php-fig/TRpoq0kdrZk))
 * Clarification on anonymous functions as arguments ([ML](https://groups.google.com/d/msg/php-fig-cs/lmkXbO5VHWw/jlD1FVpQwIgJ))
+* "All PHP files MUST end with a single blank line" actually means a single newline character (clarified by @pmjones, but not sure where)
