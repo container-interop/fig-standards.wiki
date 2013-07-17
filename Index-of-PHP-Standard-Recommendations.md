@@ -26,10 +26,7 @@ _**Note:**_ This is currently an example document used for the proposed Review W
 
 *Legend*
 
-A = Accepted
-D = Draft
-R = Review
-RJ = Rejected
+A = Accepted | D = Draft | R = Review | X = Rejected
 
 ## Editors
 
