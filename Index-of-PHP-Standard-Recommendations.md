@@ -24,9 +24,7 @@ _**Note:**_ This is currently an example document used for the proposed Review W
 | A      | 2   | Coding Style Guide    | _TBD_         | _N/A_         |
 | A      | 3   | Logger Interface      | Jordi         | _N/A_         |
 
-*Legend*
-
-A = Accepted | D = Draft | R = Review | X = Rejected
+_**Legend**: A = Accepted | D = Draft | R = Review | X = Rejected_
 
 ## Editors
 
