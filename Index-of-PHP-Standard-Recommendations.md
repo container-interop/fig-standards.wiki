@@ -1,5 +1,3 @@
-_**Note:**_ This is currently an example document used for the proposed Review Workflow bylaw. If the bylaw passes as is this page will be used to track what PSRs are at what stage, and should only be edited by the coordinator for the PSR. If the bylaw is not passed then this can be deleted and another solution can be sought out, but please leave this as is for now.
-
 ## Index by Status
 
 ### Draft
