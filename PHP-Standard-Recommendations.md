@@ -8,6 +8,9 @@
 
 ### Review
 
+| Num | Title                 | Editor        |  Coordinator  |
+|:---:|-----------------------|---------------|---------------|
+
 ### Accepted
 
 | Num | Title                 | Editor        |  Coordinator  |
