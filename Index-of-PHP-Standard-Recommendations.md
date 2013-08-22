@@ -4,6 +4,10 @@ _**Note:**_ This is currently an example document used for the proposed Review W
 
 ### Draft
 
+| Num | Title                 | Editor        |  Coordinator  |
+|:---:|-----------------------|---------------|---------------|
+| 4   | Autoloading Standard  | Paul M. Jones | Phil Sturgeon |
+
 ### Review
 
 ### Accepted
@@ -23,11 +27,13 @@ _**Note:**_ This is currently an example document used for the proposed Review W
 | A      | 1   | Basic Coding Standard | _TBD_         | _N/A_         |
 | A      | 2   | Coding Style Guide    | _TBD_         | _N/A_         |
 | A      | 3   | Logger Interface      | Jordi         | _N/A_         |
+| D      | 4   | Autoloading Standard  | Paul M. Jones | Phil Sturgeon |
 
 _**Legend**: A = Accepted | D = Draft | R = Review | X = Rejected_
 
 ## Editors
 
-| Name         | Email            |
-|--------------|------------------|
-| Jordi        |                  |
+| Name          | Email            |
+|---------------|------------------|
+| Jordi         |                  |
+| Paul M. Jones |                  |
