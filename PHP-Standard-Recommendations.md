@@ -50,5 +50,5 @@ _**Legend**: A = Accepted | D = Draft | R = Review | X = Rejected_
 [psr1]: http://www.php-fig.org/psr/1/
 [psr2]: http://www.php-fig.org/psr/2/
 [psr3]: http://www.php-fig.org/psr/3/
-[psr4]: https://github.com/php-fig/fig-standards/tree/master/proposed
+[psr4]: https://github.com/php-fig/fig-standards/tree/master/proposed/psr-4-autoloader
 [psr5]: https://github.com/phpDocumentor/fig-standards/tree/master/proposed
