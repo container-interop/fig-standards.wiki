@@ -1,3 +1,7 @@
+According to the [PSR Workflow Bylaw](https://github.com/php-fig/fig-standards/blob/master/bylaws/004-psr-workflow.md) each PSR has a status as it is being worked on. Once a proposal has passed the Entrance Vote it will be listed here as "Draft". 
+
+Unless a PSR is marked as "Accepted" it is subject to change. Draft can change drastically, but Review can still have minor changes. 
+
 ## Index by Status
 
 ### Draft
