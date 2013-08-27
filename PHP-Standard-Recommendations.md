@@ -4,12 +4,13 @@
 
 | Num | Title                         | Editor        |  Coordinator  |
 |:---:|-------------------------------|---------------|---------------|
-| 4   | [Autoloading Standard][psr4]  | Paul M. Jones | Phil Sturgeon |
+| 5   | [PHPDoc Standard][psr5]       | Mike van Riel | Phil Sturgeon |
 
 ### Review
 
-| Num | Title                 | Editor        |  Coordinator  |
-|:---:|-----------------------|---------------|---------------|
+| Num | Title                         | Editor        |  Coordinator  |
+|:---:|-------------------------------|---------------|---------------|
+| 4   | [Autoloading Standard][psr4]  | Paul M. Jones | Phil Sturgeon |
 
 ### Accepted
 
@@ -28,7 +29,8 @@
 | A      | 1   | [Basic Coding Standard][psr1] | _TBD_         | _N/A_         |
 | A      | 2   | [Coding Style Guide][psr2]    | _TBD_         | _N/A_         |
 | A      | 3   | [Logger Interface][psr3]      | Jordi         | _N/A_         |
-| D      | 4   | [Autoloading Standard][psr4]  | Paul M. Jones | Phil Sturgeon |
+| R      | 4   | [Autoloading Standard][psr4]  | Paul M. Jones | Phil Sturgeon |
+| D      | 5   | [PHPDoc Standard][psr5]       | Mike van Riel | Phil Sturgeon |
 
 _**Legend**: A = Accepted | D = Draft | R = Review | X = Rejected_
 
@@ -38,9 +40,11 @@ _**Legend**: A = Accepted | D = Draft | R = Review | X = Rejected_
 |---------------|------------------|
 | Jordi         |                  |
 | Paul M. Jones |                  |
+| Mike van Riel | mike.vanriel@naenius.com |
 
 [psr0]: http://www.php-fig.org/psr/0/
 [psr1]: http://www.php-fig.org/psr/1/
 [psr2]: http://www.php-fig.org/psr/2/
 [psr3]: http://www.php-fig.org/psr/3/
-[psr4]: https://github.com/pmjones/fig-standards/tree/master/proposed/autoloader
+[psr4]: https://github.com/php-fig/fig-standards/tree/master/proposed
+[psr5]: https://github.com/phpDocumentor/fig-standards/tree/master/proposed
