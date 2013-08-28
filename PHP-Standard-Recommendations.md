@@ -6,9 +6,10 @@ Unless a PSR is marked as "Accepted" it is subject to change. Draft can change d
 
 ### Draft
 
-| Num | Title                         | Editor        |  Coordinator  |
-|:---:|-------------------------------|---------------|---------------|
-| 5   | [PHPDoc Standard][psr5]       | Mike van Riel | Phil Sturgeon |
+| Num | Title                         | Editor         |  Coordinator  |
+|:---:|-------------------------------|----------------|---------------|
+| 5   | [PHPDoc Standard][psr5]       | Mike van Riel  | Phil Sturgeon |
+| 6   | [Caching Interface][psr6]     | Larry Garfield | Pádraic Brady |
 
 ### Review
 
@@ -35,6 +36,7 @@ Unless a PSR is marked as "Accepted" it is subject to change. Draft can change d
 | A      | 3   | [Logger Interface][psr3]      | Jordi         | _N/A_         |
 | R      | 4   | [Autoloading Standard][psr4]  | Paul M. Jones | Phil Sturgeon |
 | D      | 5   | [PHPDoc Standard][psr5]       | Mike van Riel | Phil Sturgeon |
+| D      | 6   | [Caching Interface][psr6]     | Larry Garfield | Pádraic Brady |
 
 _**Legend**: A = Accepted | D = Draft | R = Review | X = Rejected_
 
@@ -52,3 +54,4 @@ _**Legend**: A = Accepted | D = Draft | R = Review | X = Rejected_
 [psr3]: http://www.php-fig.org/psr/3/
 [psr4]: https://github.com/php-fig/fig-standards/tree/master/proposed/psr-4-autoloader
 [psr5]: https://github.com/phpDocumentor/fig-standards/tree/master/proposed
+[psr6]: https://github.com/Crell/fig-standards/blob/Cache/proposed/
