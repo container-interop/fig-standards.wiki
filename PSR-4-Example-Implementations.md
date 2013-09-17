@@ -1,5 +1,4 @@
 ```php
-
 <?php
 namespace Example;
 
@@ -7,8 +6,8 @@ namespace Example;
  * An example of a project-specific implementation.
  * 
  * After registering this autoload function with SPL, the following line
- * would cause the function to attempt to load the `\Foo\Bar\Baz\Qux` class
- * from `/path/to/project/src/Baz/Qux.php`:
+ * would cause the function to attempt to load the \Foo\Bar\Baz\Qux class
+ * from /path/to/project/src/Baz/Qux.php:
  * 
  *      new \Foo\Bar\Baz\Qux;
  *      
@@ -49,7 +48,7 @@ spl_autoload_register(function ($class) {
  * functionality of allowing multiple base directories for a single namespace
  * prefix.
  * 
- * Given a `foo-bar` package of classes in the file system at the following
+ * Given a foo-bar package of classes in the file system at the following
  * paths ...
  * 
  *     /path/to/packages/foo-bar/
@@ -62,7 +61,7 @@ spl_autoload_register(function ($class) {
  *             Qux/
  *                 QuuxTest.php    # Foo\Bar\Qux\QuuxTest
  * 
- * ... add the path to the class files for the `\Foo\Bar\` namespace prefix
+ * ... add the path to the class files for the \Foo\Bar\ namespace prefix
  * as follows:
  * 
  *      <?php
