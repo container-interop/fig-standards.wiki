@@ -9,3 +9,4 @@ It's not clear if they will go into another PSR, be added as amendments (probabl
 * Should "if ( ! " be an exception to the rule ([ML](https://groups.google.com/forum/?fromgroups=#!topic/php-fig/TRpoq0kdrZk))
 * "All PHP files MUST end with a single blank line" actually means a single newline character (clarified by @pmjones, but not sure where)
 * Where do opening braces for functions go? (not methods, not closures) [ML](https://groups.google.com/forum/#!topic/php-fig/L-vmcSG4phM)
+* Interfaces extending multiple interfaces [ML](https://groups.google.com/forum/#!topic/php-fig/EAtkRv2xqZc)
