@@ -15,7 +15,6 @@ Unless a PSR is marked as "Accepted" it is subject to change. Draft can change d
 
 | Num | Title                         | Editor        |  Coordinator  |
 |:---:|-------------------------------|---------------|---------------|
-| 4   | [Autoloading Standard][psr4]  | Paul M. Jones | Phil Sturgeon |
 
 ### Accepted
 
@@ -25,6 +24,7 @@ Unless a PSR is marked as "Accepted" it is subject to change. Draft can change d
 | 1   | [Basic Coding Standard][psr1] | _TBD_         | _N/A_         |
 | 2   | [Coding Style Guide][psr2]    | _TBD_         | _N/A_         |
 | 3   | [Logger Interface][psr3]      | Jordi         | _N/A_         |
+| 4   | [Autoloading Standard][psr4]  | Paul M. Jones | Phil Sturgeon |
 
 ## Numerical Index
 
@@ -34,7 +34,7 @@ Unless a PSR is marked as "Accepted" it is subject to change. Draft can change d
 | A      | 1   | [Basic Coding Standard][psr1] | _TBD_         | _N/A_         |
 | A      | 2   | [Coding Style Guide][psr2]    | _TBD_         | _N/A_         |
 | A      | 3   | [Logger Interface][psr3]      | Jordi         | _N/A_         |
-| R      | 4   | [Autoloading Standard][psr4]  | Paul M. Jones | Phil Sturgeon |
+| A      | 4   | [Autoloading Standard][psr4]  | Paul M. Jones | Phil Sturgeon |
 | D      | 5   | [PHPDoc Standard][psr5]       | Mike van Riel | Phil Sturgeon |
 | D      | 6   | [Caching Interface][psr6]     | Larry Garfield | Pádraic Brady |
 
@@ -52,6 +52,6 @@ _**Legend**: A = Accepted | D = Draft | R = Review | X = Rejected_
 [psr1]: http://www.php-fig.org/psr/1/
 [psr2]: http://www.php-fig.org/psr/2/
 [psr3]: http://www.php-fig.org/psr/3/
-[psr4]: https://github.com/php-fig/fig-standards/tree/master/proposed/psr-4-autoloader
+[psr4]: https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md
 [psr5]: https://github.com/phpDocumentor/fig-standards/tree/master/proposed
 [psr6]: https://github.com/Crell/fig-standards/blob/Cache/proposed/
