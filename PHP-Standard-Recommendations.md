@@ -6,10 +6,11 @@ Unless a PSR is marked as "Accepted" it is subject to change. Draft can change d
 
 ### Draft
 
-| Num | Title                         | Editor         |  Coordinator  |
-|:---:|-------------------------------|----------------|---------------|
-| 5   | [PHPDoc Standard][psr5]       | Mike van Riel  | Phil Sturgeon |
-| 6   | [Caching Interface][psr6]     | Larry Garfield | Pádraic Brady |
+| Num | Title                          | Editor          |  Coordinator  |
+|:---:|--------------------------------|-----------------|---------------|
+| 5   | [PHPDoc Standard][psr5]        | Mike van Riel   | Phil Sturgeon |
+| 6   | [Caching Interface][psr6]      | Larry Garfield  | Pádraic Brady |
+| 7   | [HTTP Message Interface][psr7] | Michael Dowling | Phil Sturgeon |
 
 ### Review
 
@@ -37,16 +38,9 @@ Unless a PSR is marked as "Accepted" it is subject to change. Draft can change d
 | A      | 4   | [Autoloading Standard][psr4]  | Paul M. Jones | Phil Sturgeon |
 | D      | 5   | [PHPDoc Standard][psr5]       | Mike van Riel | Phil Sturgeon |
 | D      | 6   | [Caching Interface][psr6]     | Larry Garfield | Pádraic Brady |
+| D      | 7   | [HTTP Message Interface][psr7] | Michael Dowling | Phil Sturgeon |
 
 _**Legend**: A = Accepted | D = Draft | R = Review | X = Rejected_
-
-## Editors
-
-| Name          | Email            |
-|---------------|------------------|
-| Jordi         |                  |
-| Paul M. Jones |                  |
-| Mike van Riel | mike.vanriel@naenius.com |
 
 [psr0]: http://www.php-fig.org/psr/0/
 [psr1]: http://www.php-fig.org/psr/1/
