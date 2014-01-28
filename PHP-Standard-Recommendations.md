@@ -49,3 +49,4 @@ _**Legend**: A = Accepted | D = Draft | R = Review | X = Rejected_
 [psr4]: https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md
 [psr5]: https://github.com/phpDocumentor/fig-standards/tree/master/proposed
 [psr6]: https://github.com/Crell/fig-standards/blob/Cache/proposed/
+[psr7]: https://github.com/php-fig/fig-standards/blob/master/proposed/http-message.md
