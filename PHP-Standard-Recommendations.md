@@ -14,8 +14,8 @@ Unless a PSR is marked as "Accepted" it is subject to change. Draft can change d
 
 | Num | Title                          | Editor          |  Coordinator  |
 |:---:|--------------------------------|-----------------|---------------|
-| 7   | [HTTP Message Interface][psr7] | Michael Dowling | Phil Sturgeon |
 | 6   | [Caching Interface][psr6]      | Larry Garfield  | Pádraic Brady |
+| 7   | [HTTP Message Interface][psr7] | Michael Dowling | Phil Sturgeon |
 
 ### Accepted
 
