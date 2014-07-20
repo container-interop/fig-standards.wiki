@@ -9,13 +9,13 @@ Unless a PSR is marked as "Accepted" it is subject to change. Draft can change d
 | Num | Title                          | Editor          |  Coordinator  |
 |:---:|--------------------------------|-----------------|---------------|
 | 5   | [PHPDoc Standard][psr5]        | Mike van Riel   | Phil Sturgeon |
-| 6   | [Caching Interface][psr6]      | Larry Garfield  | Pádraic Brady |
 
 ### Review
 
-| Num | Title                         | Editor        |  Coordinator  |
-|:---:|-------------------------------|---------------|---------------|
+| Num | Title                          | Editor          |  Coordinator  |
+|:---:|--------------------------------|-----------------|---------------|
 | 7   | [HTTP Message Interface][psr7] | Michael Dowling | Phil Sturgeon |
+| 6   | [Caching Interface][psr6]      | Larry Garfield  | Pádraic Brady |
 
 ### Accepted
 
@@ -37,7 +37,7 @@ Unless a PSR is marked as "Accepted" it is subject to change. Draft can change d
 | A      | 3   | [Logger Interface][psr3]       | Jordi           | _N/A_         |
 | A      | 4   | [Autoloading Standard][psr4]   | Paul M. Jones   | Phil Sturgeon |
 | D      | 5   | [PHPDoc Standard][psr5]        | Mike van Riel   | Phil Sturgeon |
-| D      | 6   | [Caching Interface][psr6]      | Larry Garfield  | Pádraic Brady |
+| R      | 6   | [Caching Interface][psr6]      | Larry Garfield  | Pádraic Brady |
 | R      | 7   | [HTTP Message Interface][psr7] | Michael Dowling | Phil Sturgeon |
 
 _**Legend**: A = Accepted | D = Draft | R = Review | X = Rejected_
