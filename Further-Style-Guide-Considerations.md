@@ -10,3 +10,4 @@ It's not clear if they will go into another PSR, be added as amendments (probabl
 * "All PHP files MUST end with a single blank line" actually means a single newline character (clarified by @pmjones, but not sure where)
 * Where do opening braces for functions go? (not methods, not closures) [ML](https://groups.google.com/forum/#!topic/php-fig/L-vmcSG4phM)
 * Interfaces extending multiple interfaces [ML](https://groups.google.com/forum/#!topic/php-fig/EAtkRv2xqZc)
+* Add finally to try, catch [PR](https://github.com/php-fig/fig-standards/pull/321/files)
