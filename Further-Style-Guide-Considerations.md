@@ -1,6 +1,8 @@
 Since the PSR-1 and 2 were created there have been a few edge-cases that were missed out. These are style guide questions that have fallen through the cracks and were not addressed in any of the existing PSR's.
 
-It's not clear if they will go into another PSR, be added as amendments (probably not) or listed as Errata. Discussions are happening about how amendments will be made (if at all) so this is a list of issues or threads that have raised these questions for consideration in the future.
+Some of these items may be added as errata, and when they do they can be removed from the list.
+
+Others will remain on, as considerations for an eventual new style-guide. As the FIG moves towards a deprecate/replace workflow, PSRs will eventually be replaced, and one day we'll have another that replaces PSR-2. All existing errata will be added, and these new considerations will be taken into account too.
 
 * "All PHP files MUST end with a single blank line" actually means a single newline character (clarified by @pmjones, but not sure where)
 * Where do opening braces for functions go? (not methods, not closures) [ML](https://groups.google.com/forum/#!topic/php-fig/L-vmcSG4phM)
