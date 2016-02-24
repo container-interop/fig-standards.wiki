@@ -37,4 +37,4 @@ Ability to have fall-back aliases/services: a alias/service is only declared by 
 Ability to have static tools analyzing the bindings (for instance, having Packagist analyze the bindings to search for some services...) | + | /
 Ability to have static tools help us edit the binding. For instance, a dedicated UI that can be used to create services and drag'n'drop services together (like Mouf does)| + | -
 Ability to perform simple computations on values before injecting them in a container entry | + | +
-Ability to directly debug the code generating the services (using Xdebug or a similar tool) | + | ??
+Ability to directly debug the code generating the services (using Xdebug or a similar tool) | + | +
